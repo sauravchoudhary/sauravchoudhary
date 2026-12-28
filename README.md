@@ -25,7 +25,7 @@ Experienced in working with business data, preparing management reports, analyzi
 
 ## 📊 Featured Projects
 
-### Regional Sales MIS Analysis
+### [Regional Sales MIS Analysis](https://github.com/sauravchoudhary/Regional-Sales-MIS-Analysis)
 
 **Tools:** Python, Pandas, Google Colab
 
