@@ -1,38 +1,43 @@
 # Hi, I'm Saurav Choudhary 👋
 
-### Aspiring Data Analyst | Python | SQL | Excel | Power BI
+## Data Analyst | MIS & Business Reporting
 
-I am an aspiring Data Analyst with an interest in transforming raw data into meaningful business insights.
+Data Analyst with 3 years of experience in MIS reporting, data analysis, business reporting, and dashboard development.
 
-I have experience working with MIS reporting and business data, and I am continuously improving my analytical and technical skills through practical projects.
+Experienced in working with business data, preparing management reports, analyzing sales performance, and transforming raw data into meaningful insights to support business decision-making.
 
 ## 🛠️ Technical Skills
 
-- **Excel:** Data Analysis, Formulas, Dashboards
-- **SQL:** Data Querying, Joins, CTEs, Window Functions
-- **Python:** Basics, Functions, Pandas
-- **Power BI:** Data Visualization and Dashboards
+- **Microsoft Excel:** Data Analysis, Advanced Formulas, Data Cleaning, Pivot Tables, Dashboards
+- **SQL:** Data Extraction, Joins, Aggregations, Subqueries, Data Analysis
+- **Python:** Data Analysis, Data Cleaning, Functions, Pandas
+- **Power BI:** Data Visualization, Dashboard Development, Business Reporting
+- **Tools:** Google Colab, Microsoft Excel, Power BI
+
+## 💼 Core Competencies
+
+- MIS Reporting and Management Dashboards
+- Sales and Business Performance Analysis
+- Data Cleaning and Data Transformation
+- Data Consolidation and Reporting Automation
+- KPI Tracking and Performance Monitoring
+- Business Data Analysis and Reporting
 
 ## 📊 Featured Projects
 
-### 1. Regional Sales MIS Analysis
-- Combined sales datasets from North, South, East and West regions using Pandas.
-- Performed regional sales analysis using `groupby()` and `agg()`.
-- Identified the highest-performing region.
-- Calculated total company sales of ₹7,40,000.
+### Regional Sales MIS Analysis
 
 **Tools:** Python, Pandas, Google Colab
 
-## 📚 Currently Learning
+- Consolidated sales datasets from four regions using Pandas `concat()`.
+- Performed region-wise sales analysis using `groupby()` and `agg()`.
+- Calculated total and average sales for each region.
+- Identified the highest-performing region.
+- Analyzed total company sales of ₹7,40,000.
 
-- Advanced Python and Pandas
-- SQL Interview Practice
-- Power BI and DAX
-- Real-world Data Analytics Projects
+## 📈 Professional Interests
 
-## 🎯 Career Goal
-
-To build a career as a Data Analyst by applying analytical skills to solve real-world business problems.
+Business Intelligence | Data Analytics | MIS Reporting | Sales Analytics | Business Performance Analysis
 
 ## 📫 Connect With Me
 
